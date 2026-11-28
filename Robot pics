@@ -1,0 +1,44 @@
+## Robot Views <a id="robotviews"></a>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <h3>Front</h3>
+      <img src="https://raw.githubusercontent.com/benjames7imar/Practice/main/front.jpeg" width="650" alt="Front View" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>Back</h3>
+      <img src="https://raw.githubusercontent.com/benjames7imar/Practice/main/back.jpeg" width="650" alt="Back View" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>Top</h3>
+      <img src="https://raw.githubusercontent.com/benjames7imar/Practice/main/top.jpeg" width="650" alt="Top View" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>Bottom</h3>
+      <img src="https://raw.githubusercontent.com/benjames7imar/Practice/main/bottom.jpeg" width="650" alt="Bottom View" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>Right</h3>
+      <img src="https://raw.githubusercontent.com/benjames7imar/Practice/main/right.jpeg" width="650" alt="Right View" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>Left</h3>
+      <img src="https://raw.githubusercontent.com/benjames7imar/Practice/main/left.jpeg" width="650" alt="Left View" />
+    </td>
+  </tr>
+</table>
+
+</div>
