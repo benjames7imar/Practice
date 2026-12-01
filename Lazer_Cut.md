@@ -6,7 +6,7 @@
   <tr>
     <td align="center">
       <h3>Gear</h3>
-      <img src="https://github.com/Saudi1innovators/Saudi_innovators2030/blob/2246be54cfe6c0614946f6cb3f61e9be8178be5f/t-photos/IMG_4461official%20photo.jpg?raw=true" width="650" alt="Official Photo" />
+      <img src="https://github.com/benjames7imar/Practice/blob/ca5cd2a99255f6e40ac3f4882fde16238ec8f923/Lazer%20Cut%20gear.jpeg" width="650" alt="Laser Cut Gear" />
     </td>
   </tr>
 </table>
